@@ -4,7 +4,5 @@
 2. How to visualise your data?
     * available tools
         * python
-
 3. Visualisation components
-
 4. Going back to reality
