@@ -7,6 +7,8 @@
 https://www.masswerk.at/minard/
 
 
+http://www.colourlovers.com/palettes/most-loved/all-time/meta
+
 2. How to visualise your data?
     * available tools
         * python
